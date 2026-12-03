@@ -18,34 +18,34 @@ Yahoo Finance limits 1-minute history to a short recent window. The scraper refe
 ## Data coverage
 
 <!-- data-coverage:start -->
-Last successful scrape (UTC): 2026-12-02T08:12:07.832411+00:00
+Last successful scrape (UTC): 2026-12-03T12:49:54.056328+00:00
 
 | Symbol | Latest minute date | Minute rows (run) | Latest daily date | Daily rows (run) |
 | --- | --- | ---: | --- | ---: |
-| ADRO.JK | 2026-12-02 | 1544 | 2026-12-02 | 23 |
+| ADRO.JK | 2026-12-03 | 1605 | 2026-12-03 | 23 |
 | ANDI.JK | 2026-10-26 | 1124 | 2026-10-26 | 21 |
-| ASII.JK | 2026-12-02 | 1537 | 2026-12-02 | 23 |
-| BBCA.JK | 2026-12-02 | 1549 | 2026-12-02 | 23 |
-| BBNI.JK | 2026-12-02 | 1510 | 2026-12-02 | 23 |
-| BBRI.JK | 2026-12-02 | 1547 | 2026-12-02 | 23 |
-| BMRI.JK | 2026-12-02 | 1549 | 2026-12-02 | 23 |
+| ASII.JK | 2026-12-03 | 1597 | 2026-12-03 | 23 |
+| BBCA.JK | 2026-12-03 | 1607 | 2026-12-03 | 23 |
+| BBNI.JK | 2026-12-03 | 1578 | 2026-12-03 | 23 |
+| BBRI.JK | 2026-12-03 | 1610 | 2026-12-03 | 23 |
+| BMRI.JK | 2026-12-03 | 1609 | 2026-12-03 | 23 |
 | BUMI.JK | 2026-10-26 | 1611 | 2026-10-26 | 21 |
 | BUVA.JK | 2026-10-26 | 1601 | 2026-10-26 | 21 |
-| EXCL.JK | 2026-12-02 | 1428 | 2026-12-02 | 23 |
-| GGRM.JK | 2026-12-02 | 1191 | 2026-12-02 | 23 |
-| HMSP.JK | 2026-12-02 | 864 | 2026-12-02 | 23 |
-| ICBP.JK | 2026-12-02 | 1245 | 2026-12-02 | 23 |
-| INCO.JK | 2026-12-02 | 1447 | 2026-12-02 | 23 |
-| INDF.JK | 2026-12-02 | 1360 | 2026-12-02 | 23 |
-| ISAT.JK | 2026-12-02 | 1533 | 2026-12-02 | 23 |
-| JSMR.JK | 2026-12-02 | 1255 | 2026-12-02 | 23 |
-| KLBF.JK | 2026-12-02 | 1508 | 2026-12-02 | 23 |
-| PGAS.JK | 2026-12-02 | 1493 | 2026-12-02 | 23 |
-| PTBA.JK | 2026-12-02 | 1510 | 2026-12-02 | 23 |
+| EXCL.JK | 2026-12-03 | 1503 | 2026-12-03 | 23 |
+| GGRM.JK | 2026-12-03 | 1268 | 2026-12-03 | 23 |
+| HMSP.JK | 2026-12-03 | 1020 | 2026-12-03 | 23 |
+| ICBP.JK | 2026-12-03 | 1331 | 2026-12-03 | 23 |
+| INCO.JK | 2026-12-03 | 1533 | 2026-12-03 | 23 |
+| INDF.JK | 2026-12-03 | 1480 | 2026-12-03 | 23 |
+| ISAT.JK | 2026-12-03 | 1587 | 2026-12-03 | 23 |
+| JSMR.JK | 2026-12-03 | 1341 | 2026-12-03 | 23 |
+| KLBF.JK | 2026-12-03 | 1528 | 2026-12-03 | 23 |
+| PGAS.JK | 2026-12-03 | 1557 | 2026-12-03 | 23 |
+| PTBA.JK | 2026-12-03 | 1571 | 2026-12-03 | 23 |
 | SEMA.JK | 2026-10-26 | 1516 | 2026-10-26 | 21 |
-| TINS.JK | 2026-12-02 | 1547 | 2026-12-02 | 23 |
-| TLKM.JK | 2026-12-02 | 1545 | 2026-12-02 | 23 |
-| UNVR.JK | 2026-12-02 | 1504 | 2026-12-02 | 23 |
+| TINS.JK | 2026-12-03 | 1607 | 2026-12-03 | 23 |
+| TLKM.JK | 2026-12-03 | 1606 | 2026-12-03 | 23 |
+| UNVR.JK | 2026-12-03 | 1530 | 2026-12-03 | 23 |
 <!-- data-coverage:end -->
 
 Dates in metadata are Jakarta dates on which Yahoo returned bars. They record days with data, not proof that every trading minute was returned. Daily bars refetch the last month to repair recent missed runs. Minute files use one file per IDX trading date, for example `data/minutes/BBCA.JK/2026-10-23.csv`; daily files keep all dates in `data/daily/BBCA.JK.csv`. Timestamps inside each CSV are UTC. The seven-day minute fetch is a recovery window, not a guarantee that Yahoo supplies every trading minute or seven full calendar days. The scraper fails if any configured symbol returns no bars at either interval, preventing a partial run from appearing successful.
