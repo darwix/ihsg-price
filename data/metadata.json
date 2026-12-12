@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-11T03:46:10.503984+00:00",
+  "last_successful_run": "2026-12-12T03:39:45.459834+00:00",
   "symbols": {
     "BBCA.JK": {
       "minute_dates": [
@@ -104,7 +104,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1428,
+      "minute_rows_last_run": 1605,
       "daily_rows_last_run": 23
     },
     "KLBF.JK": {
@@ -210,7 +210,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1213,
+      "minute_rows_last_run": 1363,
       "daily_rows_last_run": 23
     },
     "BUMI.JK": {
@@ -354,7 +354,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1430,
+      "minute_rows_last_run": 1607,
       "daily_rows_last_run": 23
     },
     "SEMA.JK": {
@@ -558,7 +558,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1179,
+      "minute_rows_last_run": 1305,
       "daily_rows_last_run": 23
     },
     "EXCL.JK": {
@@ -660,7 +660,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1232,
+      "minute_rows_last_run": 1394,
       "daily_rows_last_run": 23
     },
     "PTBA.JK": {
@@ -762,7 +762,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1286,
+      "minute_rows_last_run": 1456,
       "daily_rows_last_run": 23
     },
     "INCO.JK": {
@@ -864,7 +864,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1271,
+      "minute_rows_last_run": 1412,
       "daily_rows_last_run": 23
     },
     "INDF.JK": {
@@ -966,7 +966,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1262,
+      "minute_rows_last_run": 1422,
       "daily_rows_last_run": 23
     },
     "PGAS.JK": {
@@ -1068,7 +1068,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1330,
+      "minute_rows_last_run": 1493,
       "daily_rows_last_run": 23
     },
     "BBRI.JK": {
@@ -1170,7 +1170,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1432,
+      "minute_rows_last_run": 1609,
       "daily_rows_last_run": 23
     },
     "ISAT.JK": {
@@ -1272,7 +1272,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1316,
+      "minute_rows_last_run": 1481,
       "daily_rows_last_run": 23
     },
     "TINS.JK": {
@@ -1374,7 +1374,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1365,
+      "minute_rows_last_run": 1539,
       "daily_rows_last_run": 23
     },
     "ASII.JK": {
@@ -1476,7 +1476,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1401,
+      "minute_rows_last_run": 1574,
       "daily_rows_last_run": 23
     },
     "TLKM.JK": {
@@ -1578,7 +1578,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1423,
+      "minute_rows_last_run": 1599,
       "daily_rows_last_run": 23
     },
     "HMSP.JK": {
@@ -1680,7 +1680,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1039,
+      "minute_rows_last_run": 1156,
       "daily_rows_last_run": 23
     },
     "JSMR.JK": {
@@ -1782,7 +1782,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 936,
+      "minute_rows_last_run": 1060,
       "daily_rows_last_run": 23
     },
     "BBNI.JK": {
@@ -1884,7 +1884,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1396,
+      "minute_rows_last_run": 1573,
       "daily_rows_last_run": 23
     },
     "UNVR.JK": {
@@ -1986,7 +1986,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1363,
+      "minute_rows_last_run": 1534,
       "daily_rows_last_run": 23
     },
     "GGRM.JK": {
@@ -2088,7 +2088,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 961,
+      "minute_rows_last_run": 1100,
       "daily_rows_last_run": 23
     },
     "ADRO.JK": {
@@ -2190,7 +2190,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "minute_rows_last_run": 1427,
+      "minute_rows_last_run": 1604,
       "daily_rows_last_run": 23
     }
   }
